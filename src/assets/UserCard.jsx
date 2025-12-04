@@ -1,3 +1,4 @@
+
 import Surya from './images/surya.jpg'
 
 export const userData = [
@@ -8,7 +9,7 @@ export const userData = [
         description: "Front-end Developer",
         skills:
             ["UI designer", "Front-end-developer", "HTML", "CSS", "Javascript", "React", "Node"],
-        online: false,
+        Online: false,
         profile: './images/surya.jpg',
 
     },
@@ -18,33 +19,33 @@ export const userData = [
         description: "UI/UX Engineer",
         skills: ["Figma", "TailwindCSS", "Vue.js", "React", "TypeScript"],
         Online: true,
-      
+
     },
     {
-    name: "Nisha",
-    city: "Toronto",
-    description: "Front-end Developer",
-    skills: ["HTML", "CSS", "React", "Framer Motion", "TypeScript"],
-    Online: false,
-     profile: './images/surya.jpg',
+        name: "Nisha",
+        city: "Toronto",
+        description: "Front-end Developer",
+        skills: ["HTML", "CSS", "React", "Framer Motion", "TypeScript"],
+        Online: false,
+        profile: './images/surya.jpg',
     },
-  {
-    name: "Rohan",
-    city: "Berlin",
-    description: "Product Designer",
-    skills: ["Figma", "Adobe XD", "UI Design", "Prototyping", "Illustrator"],
-    Online: true,
-    profile: "./images/rohan.jpg"
-},
+    {
+        name: "Rohan",
+        city: "Berlin",
+        description: "Product Designer",
+        skills: ["Figma", "Adobe XD", "UI Design", "Prototyping", "Illustrator"],
+        Online: true,
+        profile: "./images/rohan.jpg"
+    },
 ];
 
 function User(props) {
 
     return <div className="card-container">
-        <span className="pro online">online</span>
+        <span className={props.Online ? "pro online" : "pro offline"}>{props.Online ? "online" : "offline"}</span>
         <img className="image" src={Surya} alt="" />
         <h3>{props.name}</h3>
-        <h3> Salem </h3>
+        <h3>{props.city} </h3>
         <p> Front-end-devleper</p>
         <div className='button'>
             <button className='primary'>message</button>
@@ -71,7 +72,7 @@ const UserCard = () => {
                         name={user.name}
                         city={user.city}
                         skills={user.skills}
-
+                        Online={user.Online}
                     />
 
                 )
@@ -87,3 +88,4 @@ export default UserCard
 // <User names="Surya" city="New York"
 //             description="Front-end Developer" skills={["UI designer", "Front-end-developer", "HTML", "CSS", "Javascript", "React", "Node"]}
 //             online={false} />
+

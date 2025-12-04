@@ -21,6 +21,7 @@
   border-radius: 5px;
   padding-top: 30px;
   padding-bottom: 10px;
+  
   text-align: center;
   justify-content: center;
   align-items: center;
@@ -52,12 +53,17 @@ p {
 
 
 .pro {
+
   color: black;
-  padding: 6px 12px;
+  padding: 3px 6px;
   border-radius: 4px;
   font-size: 14px;
-  left: 20%;
- 
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  right: 30%;
+
+
 }
 
 
